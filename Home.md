@@ -22,27 +22,27 @@ Fazer uma consulta por disciplina e /ou curso e a partir dessa tela pode fazer a
 * Excluir o objeto da estrutura de dados;
 
 Característica do aluno: 
-– Matrícula; 
-– Nome; 
-– Curso; 
-– Disciplinas matriculadas
+* Matrícula; 
+* Nome; 
+* Curso; 
+* Disciplinas matriculadas
 
  Característica do professor: 
-– Matrícula; 
-– Nome;
- – Lista de cursos que participa; 
-– Disciplinas que ministra
+* Matrícula; 
+* Nome;
+* Lista de cursos que participa; 
+* Disciplinas que ministra
 
 Característica do Curso: 
-– Nome; 
-– Unidade; 
-– Lista de Disciplinas;
+* Nome; 
+* Unidade; 
+* Lista de Disciplinas;
 
  Característica da Disciplina: 
-– Código; 
-– Nome; 
-– Carga-horária; 
-– Número de Vagas; 
-– Semestre e Ano.
+* Código; 
+* Nome; 
+* Carga-horária; 
+* Número de Vagas; 
+* Semestre e Ano.
 
 

@@ -1,7 +1,6 @@
 Trabalho desenvolvido para matéria de Tópicos Avançados de Programação.
 
 Pré-requisitos:
-O sistema deve armazenar todas informações em memória:
 * Cadastro de alunos;
 * Cadastro de professores;
 * Cadastro de disciplinas (Não são permitidos o cadastro de disciplinas repetidos);
